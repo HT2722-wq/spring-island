@@ -1,0 +1,120 @@
+/* ============================================================
+   nav.css — 顶部导航 & 移动端抽屉
+   ============================================================ */
+
+#global-nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 800;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.6rem 3.2rem;
+  background: transparent;
+  transition: background var(--dur-mid) var(--ease-soft),
+              border-color var(--dur-mid);
+}
+
+/* 向下滚动后出现毛玻璃背景 */
+#global-nav.scrolled {
+  background: rgba(250, 246, 240, 0.88);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(141, 184, 122, 0.15);
+}
+
+/* Logo */
+.nav-logo {
+  font-family:    var(--font-display);
+  font-size:      1.15rem;
+  font-weight:    600;
+  letter-spacing: 0.12em;
+  color:          var(--warm-black);
+  cursor:         none;
+}
+
+/* 桌面端链接组 */
+.nav-links {
+  display:     flex;
+  gap:         2.4rem;
+  align-items: center;
+}
+
+.nav-link {
+  font-size:      0.8rem;
+  font-weight:    400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color:          var(--warm-gray);
+  transition:     color var(--dur-fast);
+  position:       relative;
+  cursor:         none;
+}
+
+/* 下划线动效 */
+.nav-link::after {
+  content:          '';
+  position:         absolute;
+  bottom: -3px; left: 0; right: 0;
+  height:           1px;
+  background:       var(--green);
+  transform:        scaleX(0);
+  transform-origin: left;
+  transition:       transform var(--dur-mid) var(--ease-soft);
+}
+
+.nav-link:hover          { color: var(--warm-black); }
+.nav-link:hover::after   { transform: scaleX(1); }
+.nav-link.active         { color: var(--warm-black); }
+.nav-link.active::after  { transform: scaleX(1); }
+
+/* ---- 汉堡按钮（移动端） ---- */
+.hamburger {
+  display:        none;
+  flex-direction: column;
+  gap:            5px;
+  padding:        4px;
+  cursor:         none;
+}
+
+.hamburger span {
+  display:    block;
+  width:      22px;
+  height:     1.5px;
+  background: var(--warm-black);
+  transition: transform var(--dur-mid) var(--ease-soft),
+              opacity   var(--dur-fast);
+}
+
+/* 打开状态：变成 × */
+.hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(4.7px, 4.7px); }
+.hamburger.open span:nth-child(2) { opacity: 0; }
+.hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(4.7px, -4.7px); }
+
+/* ---- 移动端抽屉 ---- */
+.nav-drawer {
+  position:       fixed;
+  top: 0; right: 0; bottom: 0;
+  z-index:        799;
+  width:          75vw;
+  max-width:      320px;
+  background:     var(--cream-warm);
+  display:        flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items:    flex-start;
+  padding:        3rem 2.4rem;
+  gap:            2rem;
+  transform:      translateX(100%);
+  transition:     transform var(--dur-slow) var(--ease-soft);
+  box-shadow:     -4px 0 24px rgba(107, 94, 78, 0.08);
+}
+
+.nav-drawer.open {
+  transform: translateX(0);
+}
+
+.nav-drawer .nav-link {
+  font-size:      1.1rem;
+  letter-spacing: 0.1em;
+  color:          var(--warm-black);
+}

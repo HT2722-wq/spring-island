@@ -1,0 +1,166 @@
+{
+  "site": {
+    "title": "春日小岛 — 设计师与开发者作品集",
+    "description": "春日小岛的个人作品集网站。探索视觉设计、交互体验、品牌识别与数字艺术的边界。",
+    "themeColor": "#FAF6F0"
+  },
+  "home": {
+    "title": ["REALITY,", "BY DESIGN."],
+    "subtitle": "— Creative Portfolio",
+    "ctaButton": "✦ CHANGE REALITY",
+    "threadsLabel": "The Threads of My Work",
+    "threads": [
+      "Visual Design",
+      "Interactive Experience",
+      "Brand Identity",
+      "Digital Artistry"
+    ],
+    "bio": "我创造那些会留驻的体验——当设计触碰现实，美便成为功能。",
+    "bioTag": "设计师 & 开发者 — 上海"
+  },
+  "profile": {
+    "name": "春日 小岛",
+    "role": "设计师 · 开发者 · 创作者",
+    "avatar": "🌸",
+    "avatarImage": "",
+    "intro": "我是一名相信「好设计应当是不可避免的」的创意设计师与开发者。当技术与审美相遇，我致力于创造既有诗意又具目的性的数字体验。<br><br>目前专注于交互设计的边界探索、生成艺术，以及那些藏在精心打磨的界面背后的安静诗意。"
+  },
+  "experience": [
+    {
+      "period": "2022 — 至今",
+      "role": "高级产品设计师",
+      "company": "春日设计工作室 · 上海",
+      "desc": "主导视觉设计系统与交互原型，服务覆盖超过 200 万用户的数字产品。"
+    },
+    {
+      "period": "2020 — 2022",
+      "role": "UI/UX 设计师",
+      "company": "地平线数字 · 北京",
+      "desc": "为金融科技与生活方式应用打造用户体验，建立三条产品线的统一设计语言。"
+    },
+    {
+      "period": "2018 — 2020",
+      "role": "视觉设计师",
+      "company": "自由职业 · 远程",
+      "desc": "为独立客户与小型工作室提供品牌、插画与网页设计服务。"
+    }
+  ],
+  "skills": [
+    "Visual Design",
+    "UI/UX",
+    "Figma",
+    "Three.js",
+    "Branding",
+    "Motion Design",
+    "Illustration",
+    "HTML/CSS",
+    "JavaScript",
+    "GSAP",
+    "Generative Art",
+    "3D Modeling",
+    "Photography",
+    "Copywriting"
+  ],
+  "socials": [
+    {
+      "icon": "✉",
+      "label": "hello@springisland.design",
+      "url": "mailto:hello@springisland.design"
+    },
+    {
+      "icon": "◈",
+      "label": "Dribbble — /springisland",
+      "url": "https://dribbble.com/springisland"
+    },
+    {
+      "icon": "⟡",
+      "label": "GitHub — /springisland",
+      "url": "https://github.com/springisland"
+    },
+    {
+      "icon": "✦",
+      "label": "Instagram — @springisland",
+      "url": "https://instagram.com/springisland"
+    }
+  ],
+  "works": [
+    {
+      "id": "bloom",
+      "title": "Bloom Identity System",
+      "subtitle": "Branding · 2024",
+      "desc": "A spring-inspired brand identity for a wellness studio, combining organic forms with refined typography.",
+      "tags": ["branding"],
+      "emoji": "🌸",
+      "image": "",
+      "color": "#F7DDD9",
+      "tech": ["Figma", "Illustrator", "Motion Design"],
+      "fullDesc": "Bloom is a holistic wellness brand rooted in the idea of gradual, intentional growth. The identity system draws from botanical forms — soft curves, petal-like shapes, and the gentle warmth of early spring mornings. Every touchpoint, from business cards to environmental signage, carries the same quiet confidence.",
+      "gallery": ["🌸", "🌿", "✦"]
+    },
+    {
+      "id": "lumina",
+      "title": "Lumina Dashboard",
+      "subtitle": "Web Design · 2024",
+      "desc": "A data visualization platform with a warm, human-centered interface that makes complex data feel approachable.",
+      "tags": ["web"],
+      "emoji": "✦",
+      "image": "",
+      "color": "#EDE4D5",
+      "tech": ["Figma", "React", "D3.js", "GSAP"],
+      "fullDesc": "Lumina reimagines enterprise analytics with warmth and clarity. Instead of cold charts on dark backgrounds, we built a system where data feels like stories — each visualization inviting the user deeper into understanding rather than overwhelming them with noise.",
+      "gallery": ["✦", "◈", "⟡"]
+    },
+    {
+      "id": "terra",
+      "title": "Terra — 3D World",
+      "subtitle": "3D / Art · 2023",
+      "desc": "An interactive generative landscape generator with real-time lighting and seasonal transitions.",
+      "tags": ["3d"],
+      "emoji": "🌿",
+      "image": "",
+      "color": "#E0EDD8",
+      "tech": ["Three.js", "GLSL", "WebGL", "JavaScript"],
+      "fullDesc": "Terra is an experiment in digital natural beauty. Using procedural generation and custom GLSL shaders, the experience simulates the gentle rhythm of seasons — morning frost melting into spring bloom, summer haze settling into autumn gold.",
+      "gallery": ["🌿", "🌱", "✿"]
+    },
+    {
+      "id": "whisper",
+      "title": "Whisper Motion",
+      "subtitle": "Motion · 2023",
+      "desc": "A series of meditative motion graphics exploring the intersection of sound, light, and organic movement.",
+      "tags": ["motion"],
+      "emoji": "◈",
+      "image": "",
+      "color": "#F5EFE4",
+      "tech": ["After Effects", "Cinema 4D", "Touch Designer"],
+      "fullDesc": "Whisper is a five-piece motion series created for an ambient music album. Each piece translates a musical movement into visual language — soft gradients breathing in rhythm, particles drifting like dust motes in afternoon light.",
+      "gallery": ["◈", "✦", "🌸"]
+    },
+    {
+      "id": "solstice",
+      "title": "Solstice Campaign",
+      "subtitle": "Branding · 2023",
+      "desc": "Summer solstice campaign for a sustainable fashion brand, celebrating light, warmth, and conscious living.",
+      "tags": ["branding", "motion"],
+      "emoji": "☀",
+      "image": "",
+      "color": "#EBC87A33",
+      "tech": ["Photoshop", "Illustrator", "Premiere"],
+      "fullDesc": "Solstice captures the longest day of the year — golden hour stretched across every touchpoint. The campaign included OOH installations, digital activations, and a short film that followed the sun from dawn to dusk across three landscapes.",
+      "gallery": ["☀", "🌅", "✦"]
+    },
+    {
+      "id": "pebble",
+      "title": "Pebble App",
+      "subtitle": "Web Design · 2022",
+      "desc": "A mindfulness journaling app with a tactile, paper-like interface and gentle micro-animations.",
+      "tags": ["web"],
+      "emoji": "🪨",
+      "image": "",
+      "color": "#EDE4D5",
+      "tech": ["Figma", "Framer", "iOS Design"],
+      "fullDesc": "Pebble is a digital journaling app designed to feel like sitting with a worn notebook. Every interaction carries weight — the slight resistance of a page turning, the warmth of ink drying on paper, translated into pixels and motion.",
+      "gallery": ["🪨", "📖", "✦"]
+    }
+  ]
+}

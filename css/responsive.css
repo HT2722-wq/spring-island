@@ -1,0 +1,78 @@
+/* ============================================================
+   responsive.css — 响应式断点
+   断点：768px（平板）、480px（手机）
+   ============================================================ */
+
+/* ---- 平板及以下（≤ 900px）---- */
+@media (max-width: 900px) {
+  /* 关于页双栏 → 单栏 */
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .about-avatar-wrap {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-avatar { max-width: 240px; }
+}
+
+/* ---- 标准移动端（≤ 768px）---- */
+@media (max-width: 768px) {
+
+  /* 导航 */
+  #global-nav { padding: 1.2rem 1.6rem; }
+  .nav-links  { display: none; }
+  .hamburger  { display: flex; }
+
+  /* 首页 HUD */
+  .hud-title      { font-size: 1.3rem; top: 1.4rem; left: 1.6rem; }
+  .hud-clock      { display: none; }   /* 小屏隐藏时钟 */
+  .hud-bio        { display: none; }   /* 小屏隐藏简介 */
+  .hud-top-center { display: none; }   /* 小屏隐藏按钮 */
+  .hud-threads    { bottom: 1.6rem; left: 1.6rem; }
+
+  /* 作品页 */
+  .works-hero   { padding: 2rem 1.6rem 1rem; }
+  .filter-bar   { padding: 1rem 1.6rem 1.5rem; }
+  .works-grid   {
+    grid-template-columns: 1fr;
+    padding: 1.6rem 1.6rem 4rem;
+    gap: 1.2rem;
+  }
+
+  /* 详情页 */
+  .detail-back    { padding: 1rem 1.6rem 0; }
+  .detail-header  { padding: 1.5rem 1.6rem 0; }
+  .detail-hero-placeholder {
+    width:  calc(100% - 3.2rem);
+    margin: 1.5rem 1.6rem;
+  }
+  .detail-content {
+    padding: 0 1.6rem 4rem;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .detail-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* 关于页 */
+  .about-grid { padding: 2rem 1.6rem 4rem; gap: 2rem; }
+}
+
+/* ---- 小手机（≤ 480px）---- */
+@media (max-width: 480px) {
+  .detail-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .works-title { font-size: 2rem; }
+
+  .hud-threads .thread-item { font-size: 0.75rem; }
+}

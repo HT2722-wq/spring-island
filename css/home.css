@@ -1,0 +1,178 @@
+/* ============================================================
+   home.css — 首页 Hero + HUD 布局
+   ============================================================ */
+
+#page-home {
+  min-height: 100vh;
+  background: var(--cream);
+  overflow: hidden;
+}
+
+/* Three.js 渲染 Canvas（全屏底层） */
+#hero-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---- HUD 整体容器 ---- */
+.hero-hud {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  padding: 2rem 3rem;
+}
+
+/* ---- 左上角：主标题 ---- */
+.hud-title {
+  position: absolute;
+  top: 2.4rem; left: 3rem;
+  font-family:    var(--font-display);
+  font-size:      clamp(1.6rem, 4vw, 2.8rem);
+  font-weight:    700;
+  line-height:    1.1;
+  color:          var(--warm-black);
+  letter-spacing: -0.01em;
+}
+
+.hud-title span { display: block; }
+
+.hud-title .sub {
+  font-weight:    300;
+  font-style:     italic;
+  font-size:      0.55em;
+  letter-spacing: 0.08em;
+  color:          var(--warm-gray);
+  margin-top:     0.3em;
+}
+
+/* ---- 顶部中间：CTA 按钮 ---- */
+.hud-top-center {
+  position:  absolute;
+  top: 2.8rem; left: 50%;
+  transform: translateX(-50%);
+  pointer-events: all;
+}
+
+/* ---- 右上角：时钟 ---- */
+.hud-clock {
+  position:       absolute;
+  top: 2.8rem; right: 3rem;
+  font-size:      0.78rem;
+  font-weight:    300;
+  letter-spacing: 0.18em;
+  color:          var(--warm-gray);
+  text-align:     right;
+  line-height:    1.6;
+}
+
+.hud-clock .time-big {
+  font-family:    var(--font-display);
+  font-size:      1.5rem;
+  font-weight:    600;
+  color:          var(--warm-black);
+  letter-spacing: 0.04em;
+  display:        block;
+}
+
+/* ---- 左下角：作品分类栏 ---- */
+.hud-threads {
+  position: absolute;
+  bottom: 2.8rem; left: 3rem;
+  pointer-events: all;
+}
+
+.threads-label {
+  font-size:      0.65rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color:          var(--warm-gray-lt);
+  margin-bottom:  0.8rem;
+}
+
+.thread-items {
+  display:        flex;
+  flex-direction: column;
+  gap:            0.4rem;
+}
+
+.thread-item {
+  display:     flex;
+  align-items: center;
+  gap:         0.7rem;
+  font-size:   0.82rem;
+  color:       var(--warm-gray);
+  transition:  color var(--dur-fast);
+  cursor:      none;
+}
+
+.thread-item:hover { color: var(--warm-black); }
+
+.thread-dot {
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: var(--green);
+  flex-shrink: 0;
+  transition: transform var(--dur-mid) var(--ease-spring),
+              background var(--dur-fast);
+}
+
+.thread-item:hover .thread-dot {
+  transform:  scale(1.8);
+  background: var(--gold);
+}
+
+/* ---- 右下角：个人简介 ---- */
+.hud-bio {
+  position:   absolute;
+  bottom: 2.8rem; right: 3rem;
+  max-width:  260px;
+  text-align: right;
+}
+
+.bio-text {
+  font-size:   0.78rem;
+  line-height: 1.75;
+  color:       var(--warm-gray);
+  font-style:  italic;
+  font-family: var(--font-display);
+}
+
+.bio-tag {
+  margin-top:     0.8rem;
+  font-size:      0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color:          var(--warm-gray-lt);
+}
+
+/* ---- 小岛引出标签（由 island.js 动态创建） ---- */
+.island-label {
+  position: fixed;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.6s var(--ease-soft);
+}
+
+.island-label.visible { opacity: 1; }
+
+.label-line {
+  height: 1px;
+  width:  40px;
+  background: linear-gradient(90deg, transparent, var(--green-light));
+}
+
+.label-text {
+  font-size:      0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color:          var(--warm-gray);
+  white-space:    nowrap;
+}

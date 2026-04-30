@@ -1,0 +1,159 @@
+/* ============================================================
+   base.css — 全局重置与基础样式
+   ============================================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  background:   var(--cream);
+  color:        var(--warm-black);
+  font-family:  var(--font-body);
+  font-weight:  300;
+  overflow-x:   hidden;
+  cursor:       none;  /* 使用自定义光标 */
+  line-height:  1.6;
+}
+
+a    { color: inherit; text-decoration: none; cursor: none; }
+img  { display: block; max-width: 100%; }
+button { cursor: none; border: none; background: none; font-family: inherit; }
+ul   { list-style: none; }
+
+/* ---- 自定义光标 ---- */
+#cursor-dot {
+  position:   fixed;
+  top: 0; left: 0;
+  z-index:    9999;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+  transform:  translate(-50%, -50%);
+  pointer-events: none;
+  transition: transform 0.1s;
+}
+
+#cursor-ring {
+  position:   fixed;
+  top: 0; left: 0;
+  z-index:    9998;
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  border: 1.5px solid var(--green);
+  transform:  translate(-50%, -50%);
+  pointer-events: none;
+  transition:
+    width    0.3s var(--ease-soft),
+    height   0.3s var(--ease-soft),
+    opacity  0.3s,
+    border-color 0.3s;
+}
+
+/* ---- 页面转场遮罩 ---- */
+#page-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  background: var(--cream-warm);
+  pointer-events: none;
+  opacity: 0;
+}
+
+/* ---- 全局花瓣 Canvas ---- */
+#petal-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* ---- SPA 页面容器 ---- */
+.page {
+  position: fixed;
+  inset: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur-slow) var(--ease-soft);
+}
+
+.page.active {
+  opacity: 1;
+  pointer-events: all;
+  position: relative;  /* 激活时脱离 fixed 流，允许正常滚动 */
+}
+
+/* ---- 通用滚动渐显工具类 ---- */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity   0.9s var(--ease-soft),
+    transform 0.9s var(--ease-soft);
+}
+
+/* ---- 通用按钮：幽灵圆角 ---- */
+.btn-ghost {
+  display:     inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding:     0.55rem 1.6rem;
+  border:      1px solid rgba(141, 184, 122, 0.6);
+  border-radius: 99px;
+  font-size:   0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color:       var(--warm-gray);
+  background:  rgba(250, 246, 240, 0.65);
+  backdrop-filter: blur(8px);
+  transition:  all var(--dur-mid) var(--ease-soft);
+  cursor: none;
+}
+
+.btn-ghost:hover {
+  background:   var(--green-pale);
+  color:        var(--warm-black);
+  border-color: var(--green);
+  transform:    scale(1.04);
+}
+
+/* ---- 区块标题 ---- */
+.section-title {
+  font-family:  var(--font-display);
+  font-size:    1.6rem;
+  font-weight:  600;
+  color:        var(--warm-black);
+  margin-bottom: 0.6rem;
+  display:      flex;
+  align-items:  center;
+  gap:          0.7rem;
+}
+
+.section-title-accent {
+  height: 2px;
+  flex: 1;
+  background: linear-gradient(90deg, var(--green-light), transparent);
+  border-radius: 1px;
+}
+
+/* ---- 正文段落 ---- */
+.about-body {
+  font-size:   0.88rem;
+  line-height: 1.85;
+  color:       var(--warm-gray);
+}

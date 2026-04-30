@@ -1,0 +1,192 @@
+/* ============================================================
+   detail.css — 项目详情页
+   ============================================================ */
+
+#page-detail {
+  min-height:  100vh;
+  background:  var(--cream);
+  padding-top: 5.5rem;
+}
+
+/* ---- 返回按钮 ---- */
+.detail-back {
+  display:     inline-flex;
+  align-items: center;
+  gap:         0.5rem;
+  padding:     1.2rem 3rem 0;
+  font-size:      0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color:          var(--warm-gray);
+  transition:     color var(--dur-fast);
+  cursor:         none;
+}
+
+.detail-back:hover { color: var(--green); }
+
+/* ---- 头部信息区 ---- */
+.detail-header {
+  padding: 2rem 3rem 0;
+  display: flex;
+  align-items:     flex-start;
+  justify-content: space-between;
+  gap:       2rem;
+  flex-wrap: wrap;
+}
+
+.detail-title-group { flex: 1; }
+
+.detail-title {
+  font-family:    var(--font-display);
+  font-size:      clamp(2rem, 5vw, 4rem);
+  font-weight:    700;
+  line-height:    1.05;
+  color:          var(--warm-black);
+  letter-spacing: -0.02em;
+}
+
+.detail-subtitle {
+  font-family: var(--font-display);
+  font-style:  italic;
+  font-size:   1.1rem;
+  color:       var(--warm-gray);
+  margin-top:  0.4rem;
+}
+
+/* 分享按钮组 */
+.detail-share {
+  display:     flex;
+  gap:         0.6rem;
+  align-items: center;
+  padding-top: 0.5rem;
+}
+
+.share-btn {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  border:     1px solid var(--cream-deep);
+  display:    flex;
+  align-items:     center;
+  justify-content: center;
+  font-size:  0.9rem;
+  transition: all var(--dur-mid) var(--ease-spring);
+  cursor:     none;
+}
+
+.share-btn:hover {
+  background:   var(--green-pale);
+  border-color: var(--green-light);
+  transform:    scale(1.1);
+}
+
+/* ---- 首屏大图 ---- */
+.detail-hero-img-placeholder {
+  width:         calc(100% - 6rem);
+  margin:        2rem 3rem;
+  border-radius: 16px;
+  aspect-ratio:  21 / 9;
+  display:       flex;
+  align-items:   center;
+  justify-content: center;
+  font-size:     4rem;
+  /* 嫩绿边缘朦胧光晕 */
+  box-shadow:
+    0 0 40px rgba(141, 184, 122, 0.15),
+    inset 0 0 40px rgba(141, 184, 122, 0.05);
+  border: 1px solid rgba(141, 184, 122, 0.25);
+  transition: transform var(--dur-mid) var(--ease-soft);
+}
+
+.detail-hero-img-placeholder:hover {
+  transform: scale(1.005);
+}
+
+/* ---- 正文内容两栏网格 ---- */
+.detail-content {
+  padding: 0 3rem 6rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap:        4rem;
+  max-width:  1200px;
+  margin:     0 auto;
+}
+
+/* 小标签 */
+.detail-section-label {
+  font-size:      0.65rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color:          var(--warm-gray-lt);
+  margin-bottom:  1rem;
+  padding-bottom: 0.6rem;
+  border-bottom:  1px solid var(--cream-deep);
+}
+
+/* 正文 */
+.detail-body-text {
+  font-size:   0.88rem;
+  line-height: 1.85;
+  color:       var(--warm-gray);
+}
+
+/* 全宽块（画廊、相关项目） */
+.detail-full-width {
+  grid-column: 1 / -1;
+}
+
+/* 技术标签 */
+.tech-tags {
+  display:    flex;
+  gap:        0.5rem;
+  flex-wrap:  wrap;
+  margin-top: 0.5rem;
+}
+
+.tech-tag {
+  padding:        0.35rem 0.9rem;
+  border-radius:  6px;
+  border:         1px solid var(--cream-deep);
+  font-size:      0.72rem;
+  letter-spacing: 0.08em;
+  color:          var(--warm-gray);
+  transition:     all var(--dur-fast);
+}
+
+.tech-tag:hover {
+  border-color: var(--green-light);
+  color:        var(--green);
+  background:   var(--green-pale);
+}
+
+/* ---- 画廊网格 ---- */
+.detail-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.gallery-item {
+  border-radius: 12px;
+  overflow:      hidden;
+  aspect-ratio:  4 / 3;
+  cursor:        none;
+  transition:    transform var(--dur-mid) var(--ease-spring);
+  box-shadow:    0 0 0 1px rgba(141, 184, 122, 0.12);
+}
+
+.gallery-item:hover { transform: scale(1.025); }
+
+.gallery-placeholder {
+  width:  100%; height: 100%;
+  display:         flex;
+  align-items:     center;
+  justify-content: center;
+  font-size:       2rem;
+}
+
+/* ---- 相关项目网格 ---- */
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.2rem;
+}
